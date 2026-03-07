@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" width="1100" height="660">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e1e38"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="gGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f2018"/>
+      <stop offset="100%" stop-color="#0a1812"/>
+    </linearGradient>
+    <linearGradient id="gPurple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1030"/>
+      <stop offset="100%" stop-color="#130c24"/>
+    </linearGradient>
+    <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#221508"/>
+      <stop offset="100%" stop-color="#1a1006"/>
+    </linearGradient>
+    <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#200e0e"/>
+      <stop offset="100%" stop-color="#180a0a"/>
+    </linearGradient>
+    <linearGradient id="gTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1e20"/>
+      <stop offset="100%" stop-color="#071618"/>
+    </linearGradient>
+    <marker id="arrowB" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#3a6aaa"/>
+    </marker>
+    <marker id="arrowG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#3a8050"/>
+    </marker>
+    <marker id="arrowO" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#c07830"/>
+    </marker>
+    <marker id="arrowR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#a03030"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="660" fill="url(#bg)" rx="14"/>
+  <rect width="1100" height="660" fill="none" stroke="#1a2438" stroke-width="1" rx="14"/>
+
+  <!-- Title -->
+  <text x="550" y="34" text-anchor="middle" fill="#e8edf8" font-size="14" font-weight="bold" font-family="Georgia, serif" letter-spacing="2">VMWARE TO GOOGLE CLOUD MIGRATION ARCHITECTURE</text>
+  <text x="550" y="52" text-anchor="middle" fill="#2a3a55" font-size="9" font-family="'Courier New', monospace" letter-spacing="3">500 VMs · 200TB · 45 APPLICATIONS · 16 WEEKS · 53.6% COST REDUCTION</text>
+  <line x1="60" y1="62" x2="1040" y2="62" stroke="#1a2438" stroke-width="1"/>
+
+  <!-- ── LEFT: ON-PREMISES ── -->
+  <rect x="30" y="74" width="280" height="340" rx="10" fill="#0c1018" stroke="#3a2020" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="50" y="94" fill="#6a3030" font-size="9" letter-spacing="2" font-family="'Courier New', monospace">ON-PREMISES — 3 DATACENTERS</text>
+
+  <!-- DC1 Virginia -->
+  <rect x="48" y="102" width="244" height="72" rx="6" fill="url(#gRed)" stroke="#803030" stroke-width="1.5"/>
+  <text x="170" y="122" text-anchor="middle" fill="#c05050" font-size="9" letter-spacing="1" font-family="'Courier New', monospace">DC1 — VIRGINIA (PRIMARY)</text>
+  <text x="170" y="140" text-anchor="middle" fill="#e8edf8" font-size="11" font-weight="bold" font-family="Georgia, serif">220 VMs · 80TB · 12 ESXi</text>
+  <text x="170" y="158" text-anchor="middle" fill="#803030" font-size="9" font-family="'Courier New', monospace">384 vCPU · 3TB RAM · Dell EMC</text>
+
+  <!-- DC2 California -->
+  <rect x="48" y="184" width="244" height="72" rx="6" fill="url(#gRed)" stroke="#703030" stroke-width="1.5"/>
+  <text x="170" y="204" text-anchor="middle" fill="#c05050" font-size="9" letter-spacing="1" font-family="'Courier New', monospace">DC2 — CALIFORNIA (SECONDARY)</text>
+  <text x="170" y="222" text-anchor="middle" fill="#e8edf8" font-size="11" font-weight="bold" font-family="Georgia, serif">180 VMs · 60TB · 10 ESXi</text>
+  <text x="170" y="240" text-anchor="middle" fill="#803030" font-size="9" font-family="'Courier New', monospace">320 vCPU · 2.5TB RAM · NetApp</text>
+
+  <!-- DC3 Texas -->
+  <rect x="48" y="266" width="244" height="72" rx="6" fill="url(#gRed)" stroke="#703030" stroke-width="1.5"/>
+  <text x="170" y="286" text-anchor="middle" fill="#c05050" font-size="9" letter-spacing="1" font-family="'Courier New', monospace">DC3 — TEXAS (DR / DEV)</text>
+  <text x="170" y="304" text-anchor="middle" fill="#e8edf8" font-size="11" font-weight="bold" font-family="Georgia, serif">100 VMs · 60TB · 6 ESXi</text>
+  <text x="170" y="322" text-anchor="middle" fill="#803030" font-size="9" font-family="'Courier New', monospace">192 vCPU · 1.5TB RAM · Pure</text>
+
+  <!-- Totals -->
+  <rect x="48" y="350" width="244" height="50" rx="4" fill="#0f0a0a" stroke="#501818" stroke-width="1"/>
+  <text x="170" y="370" text-anchor="middle" fill="#e8edf8" font-size="10" font-weight="bold" font-family="Georgia, serif">500 VMs · 200TB · 28 ESXi · 896 vCPU</text>
+  <text x="170" y="388" text-anchor="middle" fill="#803030" font-size="9" font-family="'Courier New', monospace">3-Year TCO: $4,790,000</text>
+
+  <!-- ── MIGRATION CHANNEL (CENTER) ── -->
+  <!-- Interconnect arrow -->
+  <line x1="314" y1="220" x2="390" y2="220" stroke="#3a6aaa" stroke-width="2" marker-end="url(#arrowB)"/>
+  <text x="352" y="212" text-anchor="middle" fill="#3a6aaa" font-size="8" font-family="'Courier New', monospace">10Gbps</text>
+  <text x="352" y="234" text-anchor="middle" fill="#2a4a70" font-size="8" font-family="'Courier New', monospace">Interconnect</text>
+
+  <!-- VPN backup -->
+  <line x1="314" y1="260" x2="390" y2="260" stroke="#2a4a70" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrowB)"/>
+  <text x="352" y="252" text-anchor="middle" fill="#2a4a70" font-size="8" font-family="'Courier New', monospace">HA VPN</text>
+  <text x="352" y="272" text-anchor="middle" fill="#1a3050" font-size="8" font-family="'Courier New', monospace">backup</text>
+
+  <!-- Migration tools box -->
+  <rect x="314" y="290" width="76" height="60" rx="6" fill="#0a1420" stroke="#2a4060" stroke-width="1"/>
+  <text x="352" y="310" text-anchor="middle" fill="#4a7090" font-size="8" font-family="'Courier New', monospace">MIGRATE</text>
+  <text x="352" y="326" text-anchor="middle" fill="#4a7090" font-size="8" font-family="'Courier New', monospace">FOR CE</text>
+  <text x="352" y="342" text-anchor="middle" fill="#2a5070" font-size="8" font-family="'Courier New', monospace">DMS</text>
+
+  <!-- ── RIGHT: GCP ── -->
+  <rect x="394" y="74" width="676" height="510" rx="10" fill="#080e18" stroke="#1e3a5c" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="414" y="94" fill="#1e3a5c" font-size="9" letter-spacing="2" font-family="'Courier New', monospace">GOOGLE CLOUD PLATFORM — SHARED VPC HUB-AND-SPOKE</text>
+
+  <!-- Networking layer -->
+  <rect x="412" y="102" width="640" height="52" rx="6" fill="url(#gBlue)" stroke="#2a5080" stroke-width="1.5"/>
+  <text x="732" y="122" text-anchor="middle" fill="#4a80c0" font-size="9" letter-spacing="1" font-family="'Courier New', monospace">NETWORKING — SHARED VPC HOST PROJECT</text>
+  <text x="732" y="140" text-anchor="middle" fill="#e8edf8" font-size="11" font-weight="bold" font-family="Georgia, serif">Cloud Armor (WAF) · VPC Firewall · Defense-in-Depth · 10.0.0.0/8</text>
+
+  <!-- Three regions -->
+  <!-- us-central1 -->
+  <rect x="412" y="166" width="200" height="190" rx="6" fill="#0a1420" stroke="#2a5040" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="512" y="184" text-anchor="middle" fill="#2a7050" font-size="8" letter-spacing="1" font-family="'Courier New', monospace">us-central1 (PRIMARY)</text>
+
+  <rect x="424" y="192" width="176" height="30" rx="4" fill="url(#gGreen)" stroke="#2a6040" stroke-width="1"/>
+  <text x="512" y="207" text-anchor="middle" fill="#4ab870" font-size="9" font-family="'Courier New', monospace">Web Tier 10.1.0.0/20</text>
+  <text x="512" y="218" text-anchor="middle" fill="#3a8050" font-size="8" font-family="'Courier New', monospace">N2 · Cloud Armor · GKE</text>
+
+  <rect x="424" y="228" width="176" height="30" rx="4" fill="url(#gGreen)" stroke="#2a6040" stroke-width="1"/>
+  <text x="512" y="243" text-anchor="middle" fill="#4ab870" font-size="9" font-family="'Courier New', monospace">App Tier 10.1.16.0/20</text>
+  <text x="512" y="254" text-anchor="middle" fill="#3a8050" font-size="8" font-family="'Courier New', monospace">GKE · Cloud Run · N2/C2</text>
+
+  <rect x="424" y="264" width="176" height="30" rx="4" fill="url(#gGreen)" stroke="#2a6040" stroke-width="1"/>
+  <text x="512" y="279" text-anchor="middle" fill="#4ab870" font-size="9" font-family="'Courier New', monospace">Data Tier 10.1.32.0/20</text>
+  <text x="512" y="290" text-anchor="middle" fill="#3a8050" font-size="8" font-family="'Courier New', monospace">Cloud SQL · Filestore · M2</text>
+
+  <rect x="424" y="300" width="176" height="44" rx="4" fill="#0c1a14" stroke="#1a5030" stroke-width="1"/>
+  <text x="512" y="317" text-anchor="middle" fill="#3a7050" font-size="8" font-family="'Courier New', monospace">GKE Cluster (Regional)</text>
+  <text x="512" y="330" text-anchor="middle" fill="#3a7050" font-size="8" font-family="'Courier New', monospace">3 node pools · 0-45 nodes</text>
+  <text x="512" y="342" text-anchor="middle" fill="#3a7050" font-size="8" font-family="'Courier New', monospace">99.95% SLA</text>
+
+  <!-- us-east1 -->
+  <rect x="624" y="166" width="200" height="190" rx="6" fill="#0a1420" stroke="#2a4060" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="724" y="184" text-anchor="middle" fill="#2a5070" font-size="8" letter-spacing="1" font-family="'Courier New', monospace">us-east1 (DR FAILOVER)</text>
+
+  <rect x="636" y="192" width="176" height="30" rx="4" fill="url(#gBlue)" stroke="#2a5070" stroke-width="1"/>
+  <text x="724" y="207" text-anchor="middle" fill="#5a90c0" font-size="9" font-family="'Courier New', monospace">Web Tier 10.2.0.0/20</text>
+  <text x="724" y="218" text-anchor="middle" fill="#3a6090" font-size="8" font-family="'Courier New', monospace">Hot standby · CDN origin</text>
+
+  <rect x="636" y="228" width="176" height="30" rx="4" fill="url(#gBlue)" stroke="#2a5070" stroke-width="1"/>
+  <text x="724" y="243" text-anchor="middle" fill="#5a90c0" font-size="9" font-family="'Courier New', monospace">App Tier 10.2.16.0/20</text>
+  <text x="724" y="254" text-anchor="middle" fill="#3a6090" font-size="8" font-family="'Courier New', monospace">Read replicas · failover</text>
+
+  <rect x="636" y="264" width="176" height="30" rx="4" fill="url(#gBlue)" stroke="#2a5070" stroke-width="1"/>
+  <text x="724" y="279" text-anchor="middle" fill="#5a90c0" font-size="9" font-family="'Courier New', monospace">Data Tier 10.2.32.0/20</text>
+  <text x="724" y="290" text-anchor="middle" fill="#3a6090" font-size="8" font-family="'Courier New', monospace">Cloud SQL replicas · backup</text>
+
+  <rect x="636" y="300" width="176" height="44" rx="4" fill="#0c1020" stroke="#1a3050" stroke-width="1"/>
+  <text x="724" y="322" text-anchor="middle" fill="#3a5070" font-size="8" font-family="'Courier New', monospace">Storage: Nearline + Coldline</text>
+  <text x="724" y="338" text-anchor="middle" fill="#3a5070" font-size="8" font-family="'Courier New', monospace">70TB + 40TB lifecycle tiers</text>
+
+  <!-- us-west1 -->
+  <rect x="836" y="166" width="216" height="190" rx="6" fill="#0a1420" stroke="#2a4050" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="944" y="184" text-anchor="middle" fill="#2a4060" font-size="8" letter-spacing="1" font-family="'Courier New', monospace">us-west1 (REGIONAL)</text>
+
+  <rect x="848" y="192" width="192" height="30" rx="4" fill="#0e1828" stroke="#1a3858" stroke-width="1"/>
+  <text x="944" y="210" text-anchor="middle" fill="#4a6890" font-size="9" font-family="'Courier New', monospace">Web 10.3.0.0/20 · App 10.3.16.0/20</text>
+
+  <rect x="848" y="228" width="192" height="44" rx="4" fill="#0e1828" stroke="#1a3858" stroke-width="1"/>
+  <text x="944" y="245" text-anchor="middle" fill="#4a6890" font-size="8" font-family="'Courier New', monospace">Caching · Memorystore</text>
+  <text x="944" y="259" text-anchor="middle" fill="#4a6890" font-size="8" font-family="'Courier New', monospace">West coast users · CDN</text>
+
+  <rect x="848" y="278" width="192" height="66" rx="4" fill="#0a1820" stroke="#1a4858" stroke-width="1"/>
+  <text x="944" y="296" text-anchor="middle" fill="#3a7880" font-size="8" font-family="'Courier New', monospace">SHARED SERVICES</text>
+  <text x="944" y="311" text-anchor="middle" fill="#3a7880" font-size="8" font-family="'Courier New', monospace">Cloud Logging · Monitoring</text>
+  <text x="944" y="325" text-anchor="middle" fill="#3a7880" font-size="8" font-family="'Courier New', monospace">Sec Command Center</text>
+  <text x="944" y="339" text-anchor="middle" fill="#3a7880" font-size="8" font-family="'Courier New', monospace">Secret Manager · KMS</text>
+
+  <!-- MIGRATION WAVES bar -->
+  <rect x="412" y="370" width="640" height="90" rx="6" fill="#0a100a" stroke="#2a5030" stroke-width="1.5"/>
+  <text x="430" y="388" fill="#3a7050" font-size="9" letter-spacing="1" font-family="'Courier New', monospace">MIGRATION WAVES — 16 WEEKS</text>
+
+  <rect x="422" y="396" width="110" height="52" rx="4" fill="#0f1a10" stroke="#2a6030" stroke-width="1"/>
+  <text x="477" y="412" text-anchor="middle" fill="#5ab870" font-size="8" font-weight="bold" font-family="'Courier New', monospace">W1: Wks 1-2</text>
+  <text x="477" y="426" text-anchor="middle" fill="#4a9050" font-size="8" font-family="'Courier New', monospace">20 VMs · Pilot</text>
+  <text x="477" y="440" text-anchor="middle" fill="#3a7040" font-size="8" font-family="'Courier New', monospace">Lift-and-Shift</text>
+
+  <rect x="542" y="396" width="110" height="52" rx="4" fill="#0f1a10" stroke="#2a6030" stroke-width="1"/>
+  <text x="597" y="412" text-anchor="middle" fill="#5ab870" font-size="8" font-weight="bold" font-family="'Courier New', monospace">W2: Wks 3-5</text>
+  <text x="597" y="426" text-anchor="middle" fill="#4a9050" font-size="8" font-family="'Courier New', monospace">80 VMs · Tier 3</text>
+  <text x="597" y="440" text-anchor="middle" fill="#3a7040" font-size="8" font-family="'Courier New', monospace">Lift-and-Shift</text>
+
+  <rect x="662" y="396" width="110" height="52" rx="4" fill="#101a0c" stroke="#3a6020" stroke-width="1"/>
+  <text x="717" y="412" text-anchor="middle" fill="#6ac850" font-size="8" font-weight="bold" font-family="'Courier New', monospace">W3: Wks 6-10</text>
+  <text x="717" y="426" text-anchor="middle" fill="#5aa040" font-size="8" font-family="'Courier New', monospace">200 VMs · Tier 2</text>
+  <text x="717" y="440" text-anchor="middle" fill="#4a8030" font-size="8" font-family="'Courier New', monospace">Phased Parallel</text>
+
+  <rect x="782" y="396" width="110" height="52" rx="4" fill="#120e18" stroke="#5040a0" stroke-width="1"/>
+  <text x="837" y="412" text-anchor="middle" fill="#9070d0" font-size="8" font-weight="bold" font-family="'Courier New', monospace">W4: Wks 11-14</text>
+  <text x="837" y="426" text-anchor="middle" fill="#7050b0" font-size="8" font-family="'Courier New', monospace">150 VMs · Tier 1</text>
+  <text x="837" y="440" text-anchor="middle" fill="#5030a0" font-size="8" font-family="'Courier New', monospace">Strangler Fig</text>
+
+  <rect x="902" y="396" width="140" height="52" rx="4" fill="#1a1006" stroke="#a06820" stroke-width="1"/>
+  <text x="972" y="412" text-anchor="middle" fill="#d4964e" font-size="8" font-weight="bold" font-family="'Courier New', monospace">W5: Wks 15-16</text>
+  <text x="972" y="426" text-anchor="middle" fill="#b07030" font-size="8" font-family="'Courier New', monospace">50 VMs · Modernize</text>
+  <text x="972" y="440" text-anchor="middle" fill="#906020" font-size="8" font-family="'Courier New', monospace">GKE · Cloud Run</text>
+
+  <!-- DATA MIGRATION bar -->
+  <rect x="412" y="474" width="640" height="52" rx="6" fill="url(#gTeal)" stroke="#2a7080" stroke-width="1.5"/>
+  <text x="430" y="492" fill="#40a0b0" font-size="9" letter-spacing="1" font-family="'Courier New', monospace">DATA MIGRATION</text>
+  <text x="732" y="492" text-anchor="middle" fill="#e8edf8" font-size="10" font-weight="bold" font-family="Georgia, serif">Interconnect Rsync (100TB) · Transfer Appliance (100TB) · DMS (40TB) · STS (20TB)</text>
+  <text x="732" y="514" text-anchor="middle" fill="#2a7080" font-size="9" font-family="'Courier New', monospace">Total transfer cost: $34,500 · Checksum validation · 3-phase integrity framework</text>
+
+  <!-- SECURITY bar -->
+  <rect x="412" y="540" width="640" height="32" rx="6" fill="#0e0e20" stroke="#3a3a80" stroke-width="1"/>
+  <text x="732" y="561" text-anchor="middle" fill="#6060c0" font-size="9" font-family="'Courier New', monospace">SECURITY: Cloud Armor · VPC SC · Secret Manager · CMEK/KMS · SCC Premium · IAM Least Privilege · TLS 1.2+</text>
+
+  <!-- COST SAVINGS footer -->
+  <rect x="30" y="596" width="1040" height="46" rx="8" fill="#0a1408" stroke="#2a5020" stroke-width="1.5"/>
+  <text x="175" y="616" text-anchor="middle" fill="#4a9050" font-size="9" font-family="'Courier New', monospace">On-Prem 3yr TCO</text>
+  <text x="175" y="632" text-anchor="middle" fill="#e8edf8" font-size="12" font-weight="bold" font-family="Georgia, serif">$4,790,000</text>
+  <text x="395" y="616" text-anchor="middle" fill="#4a9050" font-size="9" font-family="'Courier New', monospace">GCP 3yr TCO</text>
+  <text x="395" y="632" text-anchor="middle" fill="#e8edf8" font-size="12" font-weight="bold" font-family="Georgia, serif">$2,224,060</text>
+  <text x="600" y="616" text-anchor="middle" fill="#4a9050" font-size="9" font-family="'Courier New', monospace">Total Savings</text>
+  <text x="600" y="632" text-anchor="middle" fill="#5ab870" font-size="12" font-weight="bold" font-family="Georgia, serif">$2,565,940 (53.6%)</text>
+  <text x="800" y="616" text-anchor="middle" fill="#4a9050" font-size="9" font-family="'Courier New', monospace">Break-Even</text>
+  <text x="800" y="632" text-anchor="middle" fill="#e8edf8" font-size="12" font-weight="bold" font-family="Georgia, serif">Month 14</text>
+  <text x="990" y="616" text-anchor="middle" fill="#4a9050" font-size="9" font-family="'Courier New', monospace">Timeline</text>
+  <text x="990" y="632" text-anchor="middle" fill="#e8edf8" font-size="12" font-weight="bold" font-family="Georgia, serif">16 Weeks</text>
+</svg>
